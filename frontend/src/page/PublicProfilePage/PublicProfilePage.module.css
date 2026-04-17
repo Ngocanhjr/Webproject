@@ -1,0 +1,238 @@
+.page {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  color: #111827;
+  overflow-y: auto;
+  padding-right: 4px;
+  scrollbar-width: thin;
+  scrollbar-color: #c7c7c7 transparent;
+}
+
+.page::-webkit-scrollbar {
+  width: 8px;
+}
+
+.page::-webkit-scrollbar-thumb {
+  background-color: #c7c7c7;
+  border-radius: 999px;
+}
+
+.page::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  background: #fff;
+  padding: 10px 0 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.backButton {
+  position: absolute;
+  left: 0;
+  width: 36px;
+  height: 36px;
+  border: 1px solid #e5e7eb;
+  border-radius: 50%;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.profileCard {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  border: 1px solid #e5e7eb;
+  border-radius: 22px;
+  background: #fff;
+  padding: 20px;
+}
+
+.avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  background: #f3f4f6;
+}
+
+.profileInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.profileInfo h2 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.profileInfo span {
+  font-size: 15px;
+  color: #6b7280;
+}
+
+.profileInfo p {
+  margin: 0;
+  font-size: 14px;
+  color: #374151;
+}
+
+.postsSection {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.sectionTitle {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.postCard,
+.emptyBox,
+.stateBox {
+  border: 1px solid #e5e7eb;
+  border-radius: 20px;
+  background: #fff;
+}
+
+.postCard {
+  padding: 18px;
+}
+
+.postHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.postAvatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.postMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.postMeta strong {
+  font-size: 15px;
+}
+
+.postMeta span {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.postContent {
+  margin-top: 14px;
+  font-size: 15px;
+  line-height: 1.65;
+  white-space: pre-wrap;
+}
+
+.postImage {
+  width: 100%;
+  margin-top: 14px;
+  border-radius: 18px;
+  object-fit: cover;
+  max-height: 420px;
+}
+
+.postStats {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+  font-size: 14px;
+  color: #4b5563;
+}
+
+.statusBtn {
+  width: 34px;
+  height: 30px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  border-radius: 6px;
+  padding: 0;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.statusBtn:hover {
+  background-color: rgba(235, 232, 232, 0.55);
+}
+
+.statusBtnActive {
+  background-color: rgba(235, 232, 232, 0.75);
+}
+
+.statusIcon {
+  width: 20px;
+  height: 20px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+
+.likeStatusIcon {
+  background-image: url("/like.svg");
+}
+
+.statusBtnActive .likeStatusIcon {
+  background-image: url("/likeActive.svg");
+}
+
+.commentStatusIcon {
+  background-image: url("/comment.svg");
+}
+
+.shareStatusIcon {
+  background-image: url("/share.svg");
+}
+
+.emptyBox,
+.stateBox {
+  padding: 28px 18px;
+  text-align: center;
+  color: #6b7280;
+}
+
+@media (max-width: 768px) {
+  .profileCard {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .profileInfo h2 {
+    font-size: 22px;
+  }
+}
